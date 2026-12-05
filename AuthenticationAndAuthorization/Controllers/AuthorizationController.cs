@@ -213,7 +213,6 @@ namespace AuthenticationAndAuthorization.Controllers
             try
             {
 
-                string Kyc6_API_SEARCH_KEY = "YOUR_KYC_SEARCH_API_KEY";
 
 
                 AppModel.ErrorResponse errorResponse = new AppModel.ErrorResponse();
@@ -551,7 +550,6 @@ namespace AuthenticationAndAuthorization.Controllers
             try
             {
 
-                string Kyc6_API_SEARCH_KEY = "YOUR_KYC_SEARCH_API_KEY";
 
 
                 AppModel.ErrorResponse errorResponse = new AppModel.ErrorResponse();
@@ -844,7 +842,6 @@ namespace AuthenticationAndAuthorization.Controllers
             string status = "";
             try
             {
-                string Kyc6_API_SEARCH_KEY = "YOUR_KYC_SEARCH_API_KEY";
 
 
                 AppModel.ErrorResponse errorResponse = new AppModel.ErrorResponse();

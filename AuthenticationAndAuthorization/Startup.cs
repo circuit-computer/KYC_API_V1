@@ -34,7 +34,13 @@ namespace AuthenticationAndAuthorization
 
             services.AddSwaggerGen(c =>
             {
-                c.SwaggerDoc("v1", new OpenApiInfo { Title = "Kyc Right Source", Version = "v1" });
+                c.SwaggerDoc("v1", new OpenApiInfo
+                {
+                    Title = "Kyc Right Source",
+                    Version = "v1",
+                    Description = "API Documentation: <a href=\"https://liveexshield.ca/documents/start.html\" target=\"_blank\">https://liveexshield.ca/documents/start.html</a>"
+                });
+                c.DocumentFilter<ExternalDocsFilter>();
                 c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
                 {
                     In = ParameterLocation.Header,
@@ -92,6 +98,18 @@ namespace AuthenticationAndAuthorization
 
 
 
+
+        public class ExternalDocsFilter : IDocumentFilter
+        {
+            public void Apply(OpenApiDocument swaggerDoc, DocumentFilterContext context)
+            {
+                swaggerDoc.ExternalDocs = new OpenApiExternalDocs
+                {
+                    Description = "KYC Right Source API Documentation",
+                    Url = new Uri("https://liveexshield.ca/documents/start.html")
+                };
+            }
+        }
 
         public class IgnoreTypesDocumentFilter : IDocumentFilter
         {

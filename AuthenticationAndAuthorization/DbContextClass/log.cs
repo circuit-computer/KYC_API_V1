@@ -15,6 +15,9 @@ namespace AuthenticationAndAuthorization.DbContextClass
 {
     public static class log
     {
+        // KYC6 search provider API key: sirf yahan badlein, poora project yahi use karta hai
+        public static readonly string Kyc6_API_SEARCH_KEY = "YOUR_KYC_SEARCH_API_KEY";
+
 
         public static string encrypt(string encryptString)
         {
@@ -139,7 +142,6 @@ namespace AuthenticationAndAuthorization.DbContextClass
             //ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12 | SecurityProtocolType.Tls | SecurityProtocolType.Tls11 | SecurityProtocolType.Ssl3;
             WebClient webClient = new WebClient();
             string EvidenceLists = "";
-            string Kyc6_API_SEARCH_KEY = "YOUR_KYC_SEARCH_API_KEY";
 
             try
             {
@@ -714,7 +716,6 @@ namespace AuthenticationAndAuthorization.DbContextClass
             string apiUrl = "";
             try 
             {
-                string Kyc6_API_SEARCH_KEY = "YOUR_KYC_SEARCH_API_KEY";
 
 
                 //if (nCustType == 1)
